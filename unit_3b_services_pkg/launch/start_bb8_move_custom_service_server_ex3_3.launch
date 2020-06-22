@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <!-- Start Service Server for move_bb8_in_square service -->
+    <node pkg="unit_3b_services_pkg" type="bb8_move_custom_service_server_ex3_3.py" name="bb8_move_custom_service_server_ex3_3_node"  output="screen">
+    </node>
+</launch>
