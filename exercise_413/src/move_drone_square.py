@@ -87,7 +87,7 @@ class MoveSquareClass(object):
     turnSeconds = 1.8
     
     i = 0
-    for i in xrange(0, 4):
+    for i in range(0, 4):
     
       # check that preempt (cancelation) has not been requested by the action client
       if self._as.is_preempt_requested():
